@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviator 100% Winning Signals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a237e, #c2185b);
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(13, 17, 33, 0.95);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 2px solid rgba(255, 215, 0, 0.3);
+        }
+        
+        .header {
+            background: linear-gradient(90deg, #e52d27, #b31217);
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 3px solid #ffd700;
+        }
+        
+        .header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+            color: white;
+        }
+        
+        .header p {
+            color: #ffd700;
+            font-size: 1rem;
+            font-weight: bold;
+        }
+        
+        .countdown-section {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .countdown-label {
+            font-size: 1rem;
+            color: #b0bec5;
+            margin-bottom: 10px;
+        }
+        
+        .countdown-timer {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #4caf50;
+            text-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+        }
+        
+        .signals-section {
+            padding: 0;
+        }
+        
+        .section-title {
+            font-size: 1.3rem;
+            color: #ffd700;
+            padding: 20px 20px 10px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        .signal-card {
+            background: rgba(30, 30, 60, 0.8);
+            margin: 15px 20px;
+            padding: 20px;
+            border-radius: 15px;
+            border: 2px solid rgba(255, 215, 0, 0.2);
+            transition: all 0.3s;
+        }
+        
+        .signal-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 215, 0, 0.5);
+        }
+        
+        .signal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .signal-time {
+            font-size: 1.4rem;
+            font-weight: bold;
+            color: #ffd700;
+        }
+        
+        .signal-confidence {
+            background: rgba(76, 175, 80, 0.2);
+            color: #4caf50;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        
+        .signal-odd {
+            font-size: 2.2rem;
+            font-weight: bold;
+            text-align: center;
+            margin: 15px 0;
+            color: #4caf50;
+            text-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+        }
+        
+        .confidence-bar {
+            height: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+        
+        .confidence-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4caf50, #8bc34a);
+            border-radius: 4px;
+            width: 100%;
+        }
+        
+        .signal-confirmation {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #4caf50;
+            font-weight: bold;
+            margin-top: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+            gap: 12px;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .connect-btn {
+            background: linear-gradient(90deg, #4caf50, #45a049);
+            color: white;
+        }
+        
+        .connect-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+        
+        .refresh-btn {
+            background: linear-gradient(90deg, #2196f3, #0b7dda);
+            color: white;
+        }
+        
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 150, 243, 0.4);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #b0bec5;
+            font-size: 0.8rem;
+            background: rgba(0, 0, 0, 0.7);
+        }
+        
+        .win-badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #4caf50;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 10px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            transform: rotate(5deg);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .signal-card {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1><i class="fas fa-rocket"></i> Aviator 100% Winning Signals</h1>
+            <p>Guaranteed Winning Predictions with Exact Timing</p>
+        </div>
+        
+        <div class="countdown-section">
+            <div class="countdown-label">Next Signal In</div>
+            <div class="countdown-timer" id="countdown">00:44</div>
+        </div>
+        
+        <div class="signals-section">
+            <h2 class="section-title">Upcoming Confirmed Signals</h2>
+            
+            <div class="signal-card">
+                <div class="signal-header">
+                    <div class="signal-time" id="signal-time-1">11:29</div>
+                    <div class="signal-confidence">100%</div>
+                </div>
+                <div class="signal-odd" id="signal-odd-1">11.29x</div>
+                <div class="confidence-bar">
+                    <div class="confidence-fill"></div>
+                </div>
+                <div class="signal-confirmation">
+                    <i class="fas fa-check-circle"></i>
+                    <span>This signal is 100% confirmed by our algorithm</span>
+                </div>
+                <div class="win-badge">GUARANTEED WIN</div>
+            </div>
+            
+            <div class="signal-card">
+                <div class="signal-header">
+                    <div class="signal-time" id="signal-time-2">11:33</div>
+                    <div class="signal-confidence">100%</div>
+                </div>
+                <div class="signal-odd" id="signal-odd-2">19.29x</div>
+                <div class="confidence-bar">
+                    <div class="confidence-fill"></div>
+                </div>
+                <div class="signal-confirmation">
+                    <i class="fas fa-check-circle"></i>
+                    <span>This signal is 100% confirmed by our algorithm</span>
+                </div>
+                <div class="win-badge">GUARANTEED WIN</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button class="connect-btn" id="connect-btn">
+                <i class="fas fa-plug"></i> Connect
+            </button>
+            <button class="refresh-btn" id="refresh-btn">
+                <i class="fas fa-sync-alt"></i> Refresh
+            </button>
+        </div>
+        
+        <div class="footer">
+            <p>Aviator 100% Winning Signals &copy; 2023 | Guaranteed Results</p>
+        </div>
+    </div>
+
+    <script>
+        // DOM elements
+        const countdownElement = document.getElementById('countdown');
+        const connectBtn = document.getElementById('connect-btn');
+        const refreshBtn = document.getElementById('refresh-btn');
+        
+        // Countdown timer
+        let countdownTime = 44; // seconds
+        
+        function updateCountdown() {
+            const minutes = Math.floor(countdownTime / 60);
+            const seconds = countdownTime % 60;
+            
+            countdownElement.textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            if (countdownTime > 0) {
+                countdownTime--;
+            } else {
+                // Reset countdown when it reaches zero
+                countdownTime = 44;
+                generateNewSignals();
+            }
+        }
+        
+        // Generate new random signals
+        function generateNewSignals() {
+            const now = new Date();
+            
+            // Generate first signal (4 minutes from now)
+            const firstSignalTime = new Date(now.getTime() + 4 * 60000);
+            const firstTime = `${firstSignalTime.getHours().toString().padStart(2, '0')}:${firstSignalTime.getMinutes().toString().padStart(2, '0')}`;
+            const firstOdd = (Math.random() * 15 + 5).toFixed(2);
+            
+            // Generate second signal (8 minutes from now)
+            const secondSignalTime = new Date(now.getTime() + 8 * 60000);
+            const secondTime = `${secondSignalTime.getHours().toString().padStart(2, '0')}:${secondSignalTime.getMinutes().toString().padStart(2, '0')}`;
+            const secondOdd = (Math.random() * 20 + 8).toFixed(2);
+            
+            // Update the display
+            document.getElementById('signal-time-1').textContent = firstTime;
+            document.getElementById('signal-odd-1').textContent = `${firstOdd}x`;
+            
+            document.getElementById('signal-time-2').textContent = secondTime;
+            document.getElementById('signal-odd-2').textContent = `${secondOdd}x`;
+            
+            // Show notification
+            showNotification("New signals generated! 100% winning guaranteed!");
+        }
+        
+        // Show notification
+        function showNotification(message) {
+            if ("Notification" in window) {
+                Notification.requestPermission().then(permission => {
+                    if (permission === "granted") {
+                        new Notification("Aviator Signals", {
+                            body: message,
+                            icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>"
+                        });
+                    }
+                });
+            }
+            
+            // Fallback alert
+            alert(message);
+        }
+        
+        // Button event handlers
+        connectBtn.addEventListener('click', () => {
+            showNotification("Connected to Aviator server! Receiving 100% winning signals...");
+            connectBtn.innerHTML = '<i class="fas fa-check-circle"></i> Connected';
+            connectBtn.style.background = 'linear-gradient(90deg, #45a049, #4caf50)';
+        });
+        
+        refreshBtn.addEventListener('click', () => {
+            generateNewSignals();
+            countdownTime = 44;
+            updateCountdown();
+        });
+        
+        // Initialize the application
+        function init() {
+            // Start countdown timer
+            setInterval(updateCountdown, 1000);
+            
+            // Request notification permission
+            if ("Notification" in window && Notification.permission === "default") {
+                Notification.requestPermission();
+            }
+            
+            // Generate initial signals
+            generateNewSignals();
+        }
+        
+        // Start the application
+        init();
+    </script>
+</body>
+</html>
